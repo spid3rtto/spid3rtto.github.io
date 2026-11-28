@@ -337,7 +337,7 @@ while True:
 
 Okay, using my code, we can verify that we can view directories such as /etc/passwd
 
-![](/writeup_mustacchio/exploitig-xxe.png)
+![](/writeup_mustacchio/exploiting-xxe.png)
 
 Looking at the /etc/passwd file, we see two existing users: barry and joe
 
