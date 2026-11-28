@@ -16,6 +16,8 @@ First, we will check if we have a connection to the machine.
 
 As we can see, we sent an ICMP echo request and got a reply back, so we have connectivity with the machine.
 
+##Acknowledgment
+
 Now we will move on to the reconnaissance phase.
 
 ![nmap-scan](/writeup_mustacchio/nmap-ports.png)
@@ -145,7 +147,7 @@ We will use the  `strings`  command to try to read something from the file.
 
 ![](/writeup_mustacchio/strings-usersbak.png)
 
-As we can see, it is an sqlite3 file, and further down we can see what appears to be a username and an MD5-hashed password.
+As we can see, it is an sqlite3 file, and further down we can see what appears to be a username and an SHA-1 hashed password.
 
 Anyway, we can analyze this file with sqlite3, because if we run the file command and specify the file, it reports that it's a SQLite 3 database.
 
@@ -310,7 +312,7 @@ else:
 
 while True:
 
-	print("\n[*] Enter the directory\n")
+	print("\n[*] Enter the file path\n")
 	path = input("")
 
 	print("\n[*] Sending a payload\n")
