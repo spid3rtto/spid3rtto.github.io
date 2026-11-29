@@ -381,7 +381,7 @@ That's it! We managed to crack his private key.
 
 ![](/writeup_mustacchio/crack-finally.png)
 
-Now let's try to connect to the machine using your private key
+Now let's try to connect to the device using Barry's private key
 
 ![](/writeup_mustacchio/connect-to-ssh.png)
 
