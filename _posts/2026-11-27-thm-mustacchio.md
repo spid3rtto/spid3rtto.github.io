@@ -16,8 +16,6 @@ First, we will check if we have a connection to the machine.
 
 As we can see, we sent an ICMP echo request and got a reply back, so we have connectivity with the machine.
 
-##Acknowledgment
-
 Now we will move on to the reconnaissance phase.
 
 ![nmap-scan](/writeup_mustacchio/nmap-ports.png)
